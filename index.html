@@ -1,0 +1,1134 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STELLA BEAUTE JEWEL シリーズ｜乾かす時間が、髪を育てる時間に変わる</title>
+<meta name="description" content="STELLA BEAUTE JEWEL シリーズのストレートアイロンとドライヤー。美ST 美髪家電賞 第1位。12/1〜12/30 期間限定20%OFF。">
+<style>
+  :root {
+    --navy: #0E1A30;
+    --navy-2: #132341;
+    --navy-3: #1B2E52;
+    --gold: #C9A96E;
+    --gold-light: #E6CD98;
+    --gold-deep: #A88A52;
+    --cream: #F6F1E9;
+    --ivory: #EDE6DA;
+    --burgundy: #8C1D2C;
+    --text: #E9E2D6;
+    --muted: #A9B0C0;
+    --line: rgba(201,169,110,.35);
+    --serif: "Yu Mincho", "YuMincho", "Hiragino Mincho ProN", "Hiragino Mincho Pro", "Noto Serif JP", "Times New Roman", serif;
+    --sans: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "YuGothic", "Noto Sans JP", Meiryo, sans-serif;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    background: var(--navy);
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: 15px;
+    line-height: 2;
+    letter-spacing: .04em;
+    overflow-x: hidden;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; }
+
+  .container { width: 100%; max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  .narrow { max-width: 680px; }
+
+  section { padding: 96px 0; }
+  .section-label {
+    display: block;
+    font-family: var(--serif);
+    font-size: 12px;
+    letter-spacing: .32em;
+    color: var(--gold);
+    text-align: center;
+    margin-bottom: 12px;
+  }
+  .section-title {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 1.7;
+    text-align: center;
+    color: var(--cream);
+    margin-bottom: 40px;
+  }
+  .section-title::after {
+    content: "";
+    display: block;
+    width: 64px; height: 1px;
+    margin: 22px auto 0;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  }
+
+  /* 金のグラデーション文字 */
+  .gold-text {
+    background: linear-gradient(180deg, #F3E1B5 0%, var(--gold) 55%, var(--gold-deep) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* ボタン */
+  .btn {
+    display: inline-block;
+    background: linear-gradient(180deg, var(--gold-light) 0%, var(--gold) 100%);
+    color: var(--navy);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: .1em;
+    padding: 18px 40px;
+    border-radius: 999px;
+    box-shadow: 0 10px 28px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.5);
+    transition: filter .3s, transform .3s;
+  }
+  .btn:hover { filter: brightness(1.06); transform: translateY(-2px); }
+  .btn.line { background: #06C755; color: #fff; box-shadow: 0 10px 28px rgba(0,0,0,.35); }
+
+  /* きらめき */
+  .sparkle {
+    position: absolute;
+    width: 22px; height: 22px;
+    background: var(--gold-light);
+    clip-path: polygon(50% 0, 60% 40%, 100% 50%, 60% 60%, 50% 100%, 40% 60%, 0 50%, 40% 40%);
+    animation: twinkle 4s ease-in-out infinite;
+    pointer-events: none;
+  }
+  @keyframes twinkle {
+    0%, 100% { opacity: .3; transform: scale(.75); }
+    50% { opacity: 1; transform: scale(1.05); }
+  }
+
+  /* 写真枠 */
+  .photo {
+    position: relative;
+    width: 100%;
+    max-width: 560px;
+    margin: 0 auto;
+    aspect-ratio: 1 / 1;
+    border-radius: 18px;
+    overflow: hidden;
+    background: #F2F1F0;
+    border: 1px solid var(--gold);
+    box-shadow: 0 24px 60px rgba(0,0,0,.45);
+  }
+  .photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+  /* ヒーロー */
+  .hero {
+    position: relative;
+    padding: 56px 0 72px;
+    background:
+      radial-gradient(ellipse at 80% 0%, rgba(201,169,110,.16) 0%, rgba(201,169,110,0) 50%),
+      radial-gradient(ellipse at 0% 100%, rgba(41,66,115,.6) 0%, rgba(41,66,115,0) 60%),
+      linear-gradient(180deg, #0B1528 0%, var(--navy) 100%);
+    overflow: hidden;
+  }
+  .brand {
+    text-align: center;
+    margin-bottom: 36px;
+  }
+  .brand-name {
+    font-family: var(--serif);
+    font-size: 26px;
+    letter-spacing: .28em;
+    line-height: 1.3;
+  }
+  .brand-series {
+    display: inline-block;
+    margin-top: 6px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--gold);
+    font-size: 11px;
+    letter-spacing: .5em;
+    color: var(--ivory);
+  }
+
+  /* 受賞 */
+  .awards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    max-width: 720px;
+    margin: 0 auto 48px;
+  }
+  .award {
+    position: relative;
+    text-align: center;
+    padding: 24px 10px 20px;
+    border: 1px solid var(--gold);
+    border-radius: 14px;
+    background: linear-gradient(180deg, rgba(201,169,110,.12) 0%, rgba(201,169,110,.02) 100%);
+  }
+  .award::before {
+    content: "";
+    position: absolute;
+    inset: 4px;
+    border: 1px solid rgba(201,169,110,.25);
+    border-radius: 10px;
+    pointer-events: none;
+  }
+  .award-media {
+    font-size: 11px;
+    letter-spacing: .1em;
+    color: var(--ivory);
+    line-height: 1.6;
+  }
+  .award-rank {
+    font-family: var(--serif);
+    line-height: 1.1;
+    margin: 6px 0 4px;
+  }
+  .award-rank .num { font-size: 64px; }
+  .award-rank .unit { font-size: 22px; margin-left: 2px; }
+  .award-rank .pre { font-size: 18px; margin-right: 4px; }
+  .award-name {
+    font-family: var(--serif);
+    font-size: 14px;
+    color: var(--cream);
+    line-height: 1.6;
+  }
+  .award-item {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 2px 12px;
+    font-size: 11px;
+    color: var(--navy);
+    background: var(--gold);
+    border-radius: 999px;
+  }
+  .award-source { margin-top: 8px; font-size: 10px; color: var(--muted); line-height: 1.6; }
+
+  .hero-inner { display: grid; gap: 40px; }
+  .hero-sub {
+    font-family: var(--serif);
+    font-size: 12px;
+    letter-spacing: .28em;
+    color: var(--gold);
+    margin-bottom: 20px;
+  }
+  .hero h1 {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: 30px;
+    line-height: 1.6;
+    color: var(--cream);
+    margin-bottom: 28px;
+  }
+  .hero p.lead { margin-bottom: 36px; color: var(--ivory); }
+  .hero-prices {
+    margin-top: 24px;
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.9;
+  }
+  .hero-prices strong { color: var(--gold-light); font-weight: 600; }
+
+  /* キャンペーンバナー */
+  .campaign {
+    position: relative;
+    padding: 20px 0;
+    background: linear-gradient(180deg, #0A1325 0%, #101E3A 100%);
+    overflow: hidden;
+  }
+  .campaign-frame {
+    position: relative;
+    margin: 0 auto;
+    max-width: 760px;
+    padding: 44px 20px 40px;
+    text-align: center;
+    border: 1px solid var(--gold);
+    outline: 1px solid rgba(201,169,110,.35);
+    outline-offset: 6px;
+  }
+  .campaign-en {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: .3em;
+    color: var(--cream);
+  }
+  .campaign-ja {
+    font-family: var(--serif);
+    font-size: 30px;
+    color: var(--cream);
+    line-height: 1.5;
+    margin-top: 6px;
+  }
+  .campaign-only { font-size: 13px; color: var(--ivory); letter-spacing: .15em; }
+  .campaign-off {
+    display: block;
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 64px;
+    line-height: 1.2;
+    margin: 4px 0 10px;
+    text-shadow: 0 0 0 transparent;
+    filter: drop-shadow(0 3px 0 rgba(140,29,44,.7));
+  }
+  .campaign-period {
+    display: inline-block;
+    padding: 8px 28px;
+    border-radius: 999px;
+    background: linear-gradient(180deg, var(--gold-light) 0%, var(--gold) 100%);
+    color: var(--navy);
+    font-weight: 700;
+    font-size: 17px;
+    letter-spacing: .08em;
+  }
+  .campaign-note {
+    margin-top: 14px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: .12em;
+    color: var(--gold-light);
+  }
+
+  /* 価格表示 */
+  .price-card {
+    max-width: 480px;
+    margin: 24px auto 0;
+    padding: 24px 16px 22px;
+    background: var(--cream);
+    color: var(--navy);
+    border-radius: 18px;
+    text-align: center;
+  }
+  .price-regular {
+    font-size: 14px;
+    color: #8A8478;
+    text-decoration: line-through;
+    text-decoration-color: var(--burgundy);
+  }
+  .price-sale {
+    display: block;
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 46px;
+    line-height: 1.2;
+    letter-spacing: .01em;
+  }
+  .price-sale small { font-family: var(--sans); font-size: 14px; font-weight: 600; margin-left: 2px; }
+  .price-badge {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 6px 18px;
+    border-radius: 999px;
+    background: var(--burgundy);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: .06em;
+  }
+  .price-caption { margin-top: 8px; font-size: 11px; color: #7C7668; }
+
+  /* お悩み */
+  .worries { background: var(--navy-2); }
+  .worry-list { list-style: none; display: grid; gap: 12px; }
+  .worry-list li {
+    position: relative;
+    padding: 18px 20px 18px 52px;
+    background: rgba(255,255,255,.04);
+    border: 1px solid rgba(201,169,110,.2);
+    border-radius: 14px;
+    line-height: 1.8;
+  }
+  .worry-list li::before {
+    content: "";
+    position: absolute;
+    left: 22px; top: 50%;
+    width: 9px; height: 9px;
+    border: 1px solid var(--gold);
+    transform: translateY(-50%) rotate(45deg);
+  }
+  .worries-close {
+    margin-top: 48px;
+    text-align: center;
+    font-family: var(--serif);
+    font-size: 18px;
+    line-height: 1.9;
+    color: var(--cream);
+  }
+  .worries-close mark {
+    background: linear-gradient(transparent 70%, rgba(201,169,110,.45) 70%);
+    color: inherit;
+  }
+
+  /* 商品紹介 */
+  .product-head { text-align: center; margin-bottom: 40px; }
+  .pickup {
+    display: inline-block;
+    margin-bottom: 18px;
+    padding: 6px 22px;
+    font-family: var(--serif);
+    font-size: 13px;
+    letter-spacing: .25em;
+    color: var(--navy);
+    background: linear-gradient(180deg, var(--gold-light) 0%, var(--gold) 100%);
+    clip-path: polygon(0 0, 100% 0, 94% 50%, 100% 100%, 0 100%, 6% 50%);
+  }
+  .product-name {
+    font-family: var(--serif);
+    font-size: 13px;
+    letter-spacing: .18em;
+    color: var(--gold);
+    margin-bottom: 2px;
+  }
+  .product-kind { font-size: 12px; color: var(--muted); letter-spacing: .2em; }
+  .product-catch {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 1.7;
+    color: var(--cream);
+    margin: 18px 0 4px;
+  }
+  .product-award {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 4px 14px;
+    border: 1px solid var(--gold);
+    border-radius: 999px;
+    font-size: 12px;
+    color: var(--gold-light);
+  }
+  .product .photo { margin-bottom: 48px; }
+
+  .feature-grid { display: grid; gap: 18px; }
+  .feature-card {
+    position: relative;
+    background: linear-gradient(180deg, rgba(255,255,255,.06) 0%, rgba(255,255,255,.02) 100%);
+    border: 1px solid rgba(201,169,110,.28);
+    border-radius: 18px;
+    padding: 34px 24px 28px;
+  }
+  .feature-num {
+    font-family: var(--serif);
+    font-size: 30px;
+    line-height: 1;
+  }
+  .feature-tag {
+    display: block;
+    margin-top: 14px;
+    font-size: 12px;
+    color: var(--gold);
+    letter-spacing: .1em;
+  }
+  .feature-card h3 {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: 19px;
+    color: var(--cream);
+    line-height: 1.6;
+    margin: 4px 0 14px;
+  }
+  .feature-card p { font-size: 14px; color: var(--ivory); }
+  .feature-card .note { display: block; margin-top: 10px; font-size: 11px; color: var(--muted); }
+
+  .spec-box {
+    margin-top: 40px;
+    padding: 30px 24px;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+  }
+  .spec-box h4 {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: 16px;
+    text-align: center;
+    color: var(--gold-light);
+    margin-bottom: 18px;
+  }
+  .spec-list { list-style: none; display: grid; gap: 8px; }
+  .spec-list li { position: relative; padding-left: 20px; font-size: 14px; line-height: 1.8; color: var(--ivory); }
+  .spec-list li::before {
+    content: "";
+    position: absolute;
+    left: 2px; top: .75em;
+    width: 6px; height: 6px;
+    background: var(--gold);
+    transform: rotate(45deg);
+  }
+  .product-cta { text-align: center; margin-top: 48px; }
+  .product-cta .price-card { margin: 0 auto 32px; }
+
+  .iron {
+    background:
+      radial-gradient(ellipse at 100% 0%, rgba(201,169,110,.14) 0%, rgba(201,169,110,0) 45%),
+      var(--navy);
+  }
+  .dryer { background: var(--navy-2); }
+
+  /* 比較表 */
+  .compare { background: var(--navy); }
+  .compare-block + .compare-block { margin-top: 72px; }
+  .compare-block h3 {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: 18px;
+    color: var(--cream);
+    text-align: center;
+    margin-bottom: 8px;
+  }
+  .scroll-hint { text-align: center; font-size: 11px; color: var(--muted); margin-bottom: 14px; }
+  .table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border-radius: 14px;
+    border: 1px solid var(--line);
+    background: var(--navy-2);
+  }
+  table.compare-table {
+    width: 100%;
+    min-width: 640px;
+    border-collapse: collapse;
+    font-size: 13px;
+    line-height: 1.7;
+  }
+  .compare-table th, .compare-table td {
+    padding: 14px 12px;
+    border-bottom: 1px solid rgba(201,169,110,.18);
+    text-align: center;
+    vertical-align: middle;
+    color: var(--ivory);
+  }
+  .compare-table thead th {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: 13px;
+    color: var(--cream);
+    background: var(--navy-3);
+  }
+  .compare-table tbody th {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    background: var(--navy-2);
+    font-weight: 500;
+    color: var(--gold-light);
+    white-space: nowrap;
+    text-align: left;
+    box-shadow: 1px 0 0 rgba(201,169,110,.25);
+  }
+  .compare-table thead th:first-child { position: sticky; left: 0; z-index: 2; }
+  .compare-table tr:last-child th, .compare-table tr:last-child td { border-bottom: none; }
+  .compare-table .hl {
+    background: rgba(201,169,110,.92);
+    color: var(--navy);
+    font-weight: 600;
+    border-bottom-color: rgba(14,26,48,.15);
+  }
+  .compare-table thead .hl { background: var(--gold-light); color: var(--navy); }
+  .compare-table .hl small { display: block; font-size: 11px; }
+  .compare-table .hl s { opacity: .7; }
+  .compare-comment {
+    margin-top: 22px;
+    padding: 22px;
+    border-left: 2px solid var(--gold);
+    background: rgba(255,255,255,.04);
+    border-radius: 0 14px 14px 0;
+    font-size: 14px;
+    line-height: 1.9;
+    color: var(--ivory);
+  }
+  .compare-footnote { margin-top: 10px; font-size: 11px; color: var(--muted); }
+
+  /* おすすめ */
+  .recommend { background: var(--navy-2); }
+  .recommend-list { list-style: none; display: grid; gap: 14px; }
+  .recommend-list li {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    padding: 22px;
+    border-radius: 14px;
+    background: rgba(255,255,255,.04);
+    border: 1px solid rgba(201,169,110,.2);
+    line-height: 1.8;
+  }
+  .check {
+    flex: 0 0 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--gold);
+    position: relative;
+    margin-top: 1px;
+  }
+  .check::after {
+    content: "";
+    position: absolute;
+    left: 9px; top: 5px;
+    width: 6px; height: 11px;
+    border: solid var(--navy);
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+  }
+
+  /* FAQ */
+  .faq { background: var(--navy); }
+  .faq-list { display: grid; gap: 12px; }
+  .faq-item {
+    background: rgba(255,255,255,.04);
+    border: 1px solid rgba(201,169,110,.22);
+    border-radius: 14px;
+    overflow: hidden;
+  }
+  .faq-item summary {
+    list-style: none;
+    cursor: pointer;
+    position: relative;
+    padding: 20px 52px 20px 56px;
+    font-family: var(--serif);
+    font-size: 15px;
+    color: var(--cream);
+    line-height: 1.7;
+  }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-item summary::before {
+    content: "Q";
+    position: absolute;
+    left: 22px; top: 18px;
+    font-size: 18px;
+    color: var(--gold);
+  }
+  .faq-item summary::after {
+    content: "";
+    position: absolute;
+    right: 24px; top: 50%;
+    width: 8px; height: 8px;
+    border-right: 1px solid var(--gold);
+    border-bottom: 1px solid var(--gold);
+    transform: translateY(-70%) rotate(45deg);
+    transition: transform .3s;
+  }
+  .faq-item[open] summary::after { transform: translateY(-30%) rotate(-135deg); }
+  .faq-answer {
+    position: relative;
+    padding: 0 24px 22px 56px;
+    font-size: 14px;
+    line-height: 1.9;
+    color: var(--ivory);
+  }
+  .faq-answer::before {
+    content: "A";
+    position: absolute;
+    left: 22px; top: -2px;
+    font-family: var(--serif);
+    font-size: 18px;
+    color: var(--gold-light);
+  }
+
+  /* フッターCTA */
+  .footer-cta {
+    position: relative;
+    text-align: center;
+    background:
+      radial-gradient(ellipse at 50% 0%, rgba(201,169,110,.18) 0%, rgba(201,169,110,0) 60%),
+      var(--navy-2);
+    overflow: hidden;
+  }
+  .footer-cta h2 {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 1.7;
+    color: var(--cream);
+    margin-bottom: 24px;
+  }
+  .footer-cta p.body { margin-bottom: 32px; color: var(--ivory); }
+  .footer-prices {
+    max-width: 520px;
+    margin: 0 auto 28px;
+    display: grid;
+    gap: 10px;
+    font-size: 13px;
+    text-align: left;
+  }
+  .footer-prices div {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 4px 12px;
+    padding: 12px 18px;
+    background: var(--cream);
+    color: var(--navy);
+    border-radius: 12px;
+    line-height: 1.7;
+  }
+  .footer-prices s { color: #8A8478; }
+  .footer-prices strong { font-weight: 700; }
+  .campaign-reminder {
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 6px 16px;
+    font-size: 12px;
+    line-height: 1.8;
+    color: var(--gold-light);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+  }
+  .cta-buttons { display: grid; gap: 14px; justify-items: center; }
+  .disclaimer { margin-top: 32px; font-size: 11px; color: var(--muted); line-height: 1.8; }
+  footer.site-footer {
+    background: #08101F;
+    color: var(--gold);
+    text-align: center;
+    padding: 28px 20px;
+    font-family: var(--serif);
+    font-size: 12px;
+    letter-spacing: .3em;
+    border-top: 1px solid var(--line);
+  }
+
+  /* フェードイン */
+  .fade { opacity: 0; transform: translateY(24px); transition: opacity 1s ease, transform 1s ease; }
+  .fade.is-visible { opacity: 1; transform: none; }
+  .no-js .fade { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .fade { opacity: 1; transform: none; transition: none; }
+    .sparkle { animation: none; }
+    html { scroll-behavior: auto; }
+  }
+
+  /* タブレット以上 */
+  @media (min-width: 768px) {
+    body { font-size: 16px; }
+    section { padding: 128px 0; }
+    .section-title { font-size: 30px; margin-bottom: 56px; }
+    .hero { padding: 80px 0 110px; }
+    .brand-name { font-size: 40px; }
+    .awards { gap: 24px; margin-bottom: 72px; }
+    .award { padding: 32px 20px 26px; }
+    .award-rank .num { font-size: 88px; }
+    .award-rank .unit { font-size: 28px; }
+    .award-name { font-size: 16px; }
+    .award-media { font-size: 13px; }
+    .hero-inner { grid-template-columns: 1.05fr 1fr; align-items: center; gap: 56px; }
+    .hero h1 { font-size: 40px; }
+    .campaign { padding: 40px 0; }
+    .campaign-ja { font-size: 44px; }
+    .campaign-off { font-size: 104px; }
+    .campaign-period { font-size: 22px; padding: 10px 48px; }
+    .product-catch { font-size: 30px; }
+    .feature-grid { grid-template-columns: repeat(3, 1fr); }
+    .spec-list { grid-template-columns: 1fr 1fr; column-gap: 32px; }
+    .worries-close { font-size: 21px; }
+    .footer-cta h2 { font-size: 30px; }
+    .price-sale { font-size: 56px; }
+    .iron .photo { max-width: 640px; }
+  }
+</style>
+</head>
+<body class="no-js">
+
+<!-- 1. ヒーロー -->
+<header class="hero">
+  <i class="sparkle" style="top:9%; left:7%;"></i>
+  <i class="sparkle" style="top:46%; right:5%; animation-delay:1.3s;"></i>
+  <i class="sparkle" style="top:22%; right:18%; width:14px; height:14px; animation-delay:2.4s;"></i>
+  <div class="container">
+    <div class="brand fade">
+      <p class="brand-name gold-text">STELLA BEAUTE</p>
+      <p class="brand-series">JEWEL SERIES</p>
+    </div>
+
+    <div class="awards fade">
+      <div class="award">
+        <p class="award-media">美ST COSME GP<br>SSTベストコスメ大賞 2026下半期</p>
+        <p class="award-rank gold-text"><span class="pre">第</span><span class="num">1</span><span class="unit">位</span></p>
+        <p class="award-name">美髪家電賞</p>
+        <span class="award-item">ストレートアイロン</span>
+      </div>
+      <div class="award">
+        <p class="award-media">楽天市場<br>ジャンル デイリーランキング</p>
+        <p class="award-rank gold-text"><span class="num">1</span><span class="unit">位</span></p>
+        <p class="award-name">家電ジャンル</p>
+        <span class="award-item">ドライヤー</span>
+        <p class="award-source">2026/4/29(水)更新（集計日：4/28）</p>
+      </div>
+    </div>
+
+    <div class="hero-inner">
+      <div class="fade">
+        <p class="hero-sub">STELLA BEAUTE JEWEL シリーズ</p>
+        <h1>乾かす時間が、<br>髪を育てる時間に<br>変わる</h1>
+        <p class="lead">強風で急いで乾かすドライヤーでも、熱で無理に伸ばすアイロンでもありません。うるおいを守りながら乾かし、整える。使うたび、ツヤが積み重なる2台です。</p>
+        <a href="#contact" class="btn">サロンで体験・相談する</a>
+        <p class="hero-prices">
+          アイロン <s>38,000円</s> → <strong>30,400円</strong>／ドライヤー <s>55,000円</s> → <strong>44,000円</strong>（税込）<br>
+          ※12/1〜12/30 期間限定キャンペーン価格
+        </p>
+      </div>
+      <div class="photo fade">
+        <img src="images/hero.jpg" alt="STELLA BEAUTE のストレートアイロンで髪を整える女性" width="1264" height="1264">
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- キャンペーンバナー -->
+<section class="campaign" aria-label="期間限定キャンペーン">
+  <div class="container">
+    <div class="campaign-frame fade">
+      <i class="sparkle" style="top:30%; left:8%;"></i>
+      <i class="sparkle" style="top:30%; right:8%; animation-delay:1.6s;"></i>
+      <p class="campaign-en">DECEMBER LIMITED SALE</p>
+      <p class="campaign-ja">12/1〜12/30 期間限定</p>
+      <p class="campaign-only">― JEWELシリーズ ―</p>
+      <span class="campaign-off gold-text">20% OFF</span>
+      <p class="campaign-period">12月1日 〜 12月30日</p>
+      <p class="campaign-note">台数限定／なくなり次第終了</p>
+    </div>
+  </div>
+</section>
+
+<main>
+
+  <!-- 2. お悩み -->
+  <section class="worries">
+    <div class="container narrow fade">
+      <span class="section-label">CONCERNS</span>
+      <h2 class="section-title">こんなお悩み<br>ありませんか？</h2>
+      <ul class="worry-list">
+        <li>乾かすと広がって、まとまらない</li>
+        <li>年々パサつきとツヤのなさが気になる</li>
+        <li>アイロンをすると髪が硬く、パサッと見える</li>
+        <li>白髪が混じってから、髪が扱いにくくなった</li>
+        <li>ブローが苦手で、サロンの仕上がりが家で再現できない</li>
+      </ul>
+      <p class="worries-close">その原因の多くは、<br><mark>髪の水分不足と熱・摩擦のダメージ</mark>です。</p>
+    </div>
+  </section>
+
+  <!-- 3. アイロン（イチ押し） -->
+  <section class="product iron" id="iron">
+    <div class="container">
+      <div class="product-head fade">
+        <span class="pickup">PICK UP</span>
+        <span class="section-label">STRAIGHT IRON</span>
+        <p class="product-name">Shine Protect Hair Iron JEWEL</p>
+        <p class="product-kind">ストレートアイロン</p>
+        <h2 class="product-catch">スチームでうるおわせてから、<br>整えるアイロン</h2>
+        <p class="product-award">美ST 美髪家電賞 第1位（SSTベストコスメ大賞 2026下半期）</p>
+        <div class="price-card">
+          <span class="price-regular">通常 38,000円（税込）</span>
+          <span class="price-sale">30,400<small>円（税込）</small></span>
+          <span class="price-badge">20%OFF ／ 7,600円引き</span>
+          <p class="price-caption">12/1〜12/30 期間限定・台数限定</p>
+        </div>
+      </div>
+
+      <div class="photo fade">
+        <img src="images/iron.jpg" alt="Shine Protect Hair Iron JEWEL（ネイビー・ホワイト・ピンクの3色）" loading="lazy" width="1400" height="1400">
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card fade">
+          <div class="feature-num gold-text">01</div>
+          <span class="feature-tag">高温スチーム モイストプロテクトスチーム</span>
+          <h3>約140℃のスチームで包み、<br>熱の乾燥から守る</h3>
+          <p>安定したスチームで髪を包み込み、熱による乾燥から守ります。ヒントは、繊維を傷めないクリーニング店の業務用アイロンです。</p>
+        </article>
+        <article class="feature-card fade">
+          <div class="feature-num gold-text">02</div>
+          <span class="feature-tag">摩擦レスプレート トリニティヴェールプレート</span>
+          <h3>つぶさず、引っかけず、<br>なめらかに通せる</h3>
+          <p>グラフェン（熱を均一に伝える炭素素材）×ジュエリー素材×ボタニカルオイル配合。圧力を分散し、髪をやさしく滑らせます。</p>
+        </article>
+        <article class="feature-card fade">
+          <div class="feature-num gold-text">03</div>
+          <span class="feature-tag">40℃から使える優しさ</span>
+          <h3>40〜200℃／8段階で、<br>髪に合わせて使い分け</h3>
+          <p>ダメージが気になる髪や仕上げには低温、しっかり伸ばしたい時は高温＋スチームと、その日の髪に合わせて選べます。</p>
+        </article>
+      </div>
+
+      <div class="spec-box fade">
+        <h4>毎日の使いやすさ</h4>
+        <ul class="spec-list">
+          <li>275gと軽い</li>
+          <li>プレート幅26mmでストレートもカールも可</li>
+          <li>給水タンクはマグネットで簡単着脱（13ml）</li>
+          <li>メモリ機能・自動ロック・60分オートオフ</li>
+          <li>海外電圧対応</li>
+        </ul>
+      </div>
+
+      <div class="product-cta fade">
+        <div class="price-card">
+          <span class="price-regular">通常 38,000円（税込）</span>
+          <span class="price-sale">30,400<small>円（税込）</small></span>
+          <span class="price-badge">20%OFF ／ 7,600円引き</span>
+        </div>
+        <a href="#contact" class="btn">サロンで体験・相談する</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. ドライヤー -->
+  <section class="product dryer" id="dryer">
+    <div class="container">
+      <div class="product-head fade">
+        <span class="section-label">HAIR DRYER</span>
+        <p class="product-name">Shine Rebirth Hair Dryer JEWEL</p>
+        <p class="product-kind">ドライヤー</p>
+        <h2 class="product-catch">やさしい風なのに、すぐ乾く。<br>しかも頭皮までケア</h2>
+        <p class="product-award">楽天市場 ジャンル デイリーランキング1位（家電）</p>
+        <div class="price-card">
+          <span class="price-regular">通常 55,000円（税込）</span>
+          <span class="price-sale">44,000<small>円（税込）</small></span>
+          <span class="price-badge">20%OFF ／ 11,000円引き</span>
+          <p class="price-caption">12/1〜12/30 期間限定・台数限定</p>
+        </div>
+      </div>
+
+      <div class="photo fade">
+        <img src="images/dryer.jpg" alt="Shine Rebirth Hair Dryer JEWEL（ネイビー・ピンク・ホワイトの3色）" loading="lazy" width="1400" height="1400">
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card fade">
+          <div class="feature-num gold-text">01</div>
+          <span class="feature-tag">頭皮ケア光 LLLT</span>
+          <h3>乾かしながら、<br>頭皮環境を整えるサポート</h3>
+          <p>LLLT＝頭皮に届く低出力レーザーの光。米国FDAで薄毛ケア用途で認可された技術がベースです。髪だけでなく、土台から考えるドライヤーです。</p>
+        </article>
+        <article class="feature-card fade">
+          <div class="feature-num gold-text">02</div>
+          <span class="feature-tag">包み込む風 ハイパー・グロスフロー</span>
+          <h3>広く均一な風で、<br>乾燥を抑えながら速乾</h3>
+          <p>直線的な強風ではなく、髪全体を包むように広がる風。熱さを感じにくく、乾燥を抑えながら速く乾かします。</p>
+          <span class="note">※検証で完全乾燥まで4分59秒</span>
+        </article>
+        <article class="feature-card fade">
+          <div class="feature-num gold-text">03</div>
+          <span class="feature-tag">うるおいイオン モイストプラズマイオン約2億個</span>
+          <h3>水分バランスを整えて、<br>まとまりとツヤへ</h3>
+          <p>髪の水分バランスを整え、静電気を抑えることで、広がりにくくツヤのある仕上がりへ導きます。</p>
+          <span class="note">※検証で水分量+6.6%、光沢度+36.3%（SOUKEN調べ）</span>
+        </article>
+      </div>
+
+      <div class="spec-box fade">
+        <h4>毎日の使いやすさ</h4>
+        <ul class="spec-list">
+          <li>約450gと軽い</li>
+          <li>センター重心で疲れにくい</li>
+          <li>親指1本で操作</li>
+          <li>折りたたみ可</li>
+          <li>海外電圧対応（100-240V）</li>
+          <li>お手入れが楽なセルフクリーニング機能</li>
+          <li>HEAT・MOIST・SPEED 各3段階</li>
+        </ul>
+      </div>
+
+      <div class="product-cta fade">
+        <div class="price-card">
+          <span class="price-regular">通常 55,000円（税込）</span>
+          <span class="price-sale">44,000<small>円（税込）</small></span>
+          <span class="price-badge">20%OFF ／ 11,000円引き</span>
+        </div>
+        <a href="#contact" class="btn">サロンで体験・相談する</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. 比較表 -->
+  <section class="compare">
+    <div class="container">
+      <div class="fade">
+        <span class="section-label">COMPARISON</span>
+        <h2 class="section-title">他社と何が違うの？</h2>
+      </div>
+
+      <div class="compare-block fade">
+        <h3>ストレートアイロン比較</h3>
+        <p class="scroll-hint">← 横にスクロールできます →</p>
+        <div class="table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th scope="col"></th>
+                <th scope="col" class="hl">ステラボーテ</th>
+                <th scope="col">リファ</th>
+                <th scope="col">KINUJO</th>
+                <th scope="col">パナソニック</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">価格（税込）</th>
+                <td class="hl"><s>38,000円</s><br>30,400円<small>12/30まで 20%OFF</small></td>
+                <td>—</td><td>—</td><td>—</td>
+              </tr>
+              <tr>
+                <th scope="row">スチーム</th>
+                <td class="hl">◎ 約140℃の<br>給水式スチーム</td>
+                <td>× なし</td><td>× なし</td><td>△ ナノイー<br>（スチームではない）</td>
+              </tr>
+              <tr>
+                <th scope="row">最低温度</th>
+                <td class="hl">40℃</td>
+                <td>140℃</td><td>130℃</td><td>130℃</td>
+              </tr>
+              <tr>
+                <th scope="row">プレート</th>
+                <td class="hl">ジュエリー×<br>ボタニカルオイル配合</td>
+                <td>カーボンレイヤー</td><td>シルクプレート</td><td>スムースグロス<br>コーティング</td>
+              </tr>
+              <tr>
+                <th scope="row">重さ</th>
+                <td class="hl">275g</td>
+                <td>約295〜325g</td><td>約370g前後</td><td>約380g</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-comment">水分を足しながら伸ばせること、低温から使えること。この2つが、ダメージを気にする方への大きな違いです。</p>
+      </div>
+
+      <div class="compare-block fade">
+        <h3>ドライヤー比較</h3>
+        <p class="scroll-hint">← 横にスクロールできます →</p>
+        <div class="table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th scope="col"></th>
+                <th scope="col" class="hl">ステラボーテ</th>
+                <th scope="col">ダイソン</th>
+                <th scope="col">パナソニック<br>ナノケア</th>
+                <th scope="col">リファ</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">価格（税込）</th>
+                <td class="hl"><s>55,000円</s><br>44,000円<small>12/30まで 20%OFF</small></td>
+                <td>—</td><td>—</td><td>—</td>
+              </tr>
+              <tr>
+                <th scope="row">頭皮ケア</th>
+                <td class="hl">◎ LLLT搭載</td>
+                <td>△ なし</td><td>△ なし</td><td>△ なし</td>
+              </tr>
+              <tr>
+                <th scope="row">うるおいケア</th>
+                <td class="hl">◎ プラズマイオン</td>
+                <td>○ ツヤ出し</td><td>◎ ナノイー</td><td>○ ハイドロイオン</td>
+              </tr>
+              <tr>
+                <th scope="row">風の特徴</th>
+                <td class="hl">包み込む均一な風</td>
+                <td>強風・速乾</td><td>標準</td><td>センサーで温冷自動切替</td>
+              </tr>
+              <tr>
+                <th scope="row">重さ</th>
+                <td class="hl">約450g</td>
+                <td>約660〜720g</td><td>約550g</td><td>約325〜520g</td>
+              </tr>
+              <tr>
+                <th scope="row">海外対応・<br>折りたたみ</th>
+                <td class="hl">両方◎</td>
+                <td>△</td><td>× 折りたたみ不可</td><td>◎</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-comment">速さだけなら他社にも良い製品があります。ステラボーテの強みは、乾かしながら頭皮と髪を同時にケアできることです。</p>
+        <p class="compare-footnote">※比較内容は各社公表情報をもとにした目安です。モデルにより異なる場合があります。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. おすすめ -->
+  <section class="recommend">
+    <div class="container narrow fade">
+      <span class="section-label">RECOMMEND</span>
+      <h2 class="section-title">こんな方におすすめ</h2>
+      <ul class="recommend-list">
+        <li><span class="check" aria-hidden="true"></span>アイロンの熱ダメージが怖くて、今まで使えなかった方</li>
+        <li><span class="check" aria-hidden="true"></span>ブローが苦手でも、乾かすだけでまとまる髪にしたい方</li>
+        <li><span class="check" aria-hidden="true"></span>白髪ぼかしやカラーを長くきれいに保ちたい方</li>
+        <li><span class="check" aria-hidden="true"></span>1台を長く、丁寧に使いたい方</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 7. FAQ -->
+  <section class="faq">
+    <div class="container narrow fade">
+      <span class="section-label">FAQ</span>
+      <h2 class="section-title">よくある質問</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>スチームの水は必要ですか？</summary>
+          <div class="faq-answer">アイロンは140℃以上でスチームが使えます。水道水を専用タンクに入れるだけです。スチームOFFでも通常のアイロンとして使えます。</div>
+        </details>
+        <details class="faq-item">
+          <summary>ダメージ毛でも使えますか？</summary>
+          <div class="faq-answer">はい。アイロンは低温設定から、ドライヤーはMOISTを高めに使うのがおすすめです。髪の状態はサロンでご相談ください。</div>
+        </details>
+        <details class="faq-item">
+          <summary>重くないですか？</summary>
+          <div class="faq-answer">アイロン275g、ドライヤー450gとどちらも軽量設計です。</div>
+        </details>
+        <details class="faq-item">
+          <summary>海外でも使えますか？</summary>
+          <div class="faq-answer">どちらも100-240V対応です（変換プラグは別途必要）。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. フッターCTA -->
+  <section class="footer-cta" id="contact">
+    <i class="sparkle" style="top:14%; left:9%;"></i>
+    <i class="sparkle" style="bottom:18%; right:8%; animation-delay:2s;"></i>
+    <div class="container narrow fade">
+      <span class="section-label">CONSULTATION</span>
+      <h2>まずは、<br>サロンで触ってみてください</h2>
+      <p class="body">風のやわらかさも、スチームのツヤも、体感すると一番分かります。ご購入前のご相談だけでも大歓迎です。</p>
+      <div class="footer-prices">
+        <div><span>アイロン Shine Protect Hair Iron JEWEL</span><span><s>38,000円</s> → <strong>30,400円</strong>（税込）</span></div>
+        <div><span>ドライヤー Shine Rebirth Hair Dryer JEWEL</span><span><s>55,000円</s> → <strong>44,000円</strong>（税込）</span></div>
+      </div>
+      <p class="campaign-reminder">12月30日まで／台数限定のため、期間内でも終了する場合があります</p>
+      <div class="cta-buttons">
+        <a href="https://lin.ee/6WoCtZC" class="btn line" target="_blank" rel="noopener">LINEで問い合わせる</a>
+      </div>
+      <p class="disclaimer">価格は税込です。仕様・価格は変更になる場合があります。効果の感じ方には個人差があります。<br>受賞・ランキングは各媒体の発表・集計時点のものです。</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">STELLA BEAUTE JEWEL</footer>
+
+<script>
+  (function () {
+    document.body.classList.remove('no-js');
+    var items = document.querySelectorAll('.fade');
+    if (!('IntersectionObserver' in window)) {
+      items.forEach(function (el) { el.classList.add('is-visible'); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+    items.forEach(function (el) { io.observe(el); });
+  })();
+</script>
+</body>
+</html>
