@@ -673,6 +673,38 @@
     border: 1px solid var(--line);
     border-radius: 999px;
   }
+  .line-services {
+    max-width: 520px;
+    margin: 0 auto 28px;
+    padding: 22px 16px 18px;
+    border: 1px solid var(--gold);
+    border-radius: 16px;
+    background: rgba(201,169,110,.06);
+  }
+  .line-services-title {
+    font-family: var(--serif);
+    font-size: 15px;
+    color: var(--gold-light);
+    margin-bottom: 14px;
+  }
+  .line-services ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+  .line-services li {
+    padding: 12px 4px;
+    border-radius: 10px;
+    background: var(--cream);
+    color: var(--navy);
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.5;
+  }
+  .line-services li span { display: block; font-size: 10px; font-weight: 400; color: #7C7668; margin-top: 2px; }
+  .line-services-note { margin-top: 12px; font-size: 12px; color: var(--ivory); line-height: 1.8; }
+  .campaign-line { margin-top: 10px; font-size: 12px; letter-spacing: .08em; color: var(--ivory); }
   .cta-buttons { display: grid; gap: 14px; justify-items: center; }
   .disclaimer { margin-top: 32px; font-size: 11px; color: var(--muted); line-height: 1.8; }
   footer.site-footer {
@@ -784,6 +816,7 @@
       <span class="campaign-off gold-text">20% OFF</span>
       <p class="campaign-period">12月1日 〜 12月30日</p>
       <p class="campaign-note">台数限定／なくなり次第終了</p>
+      <p class="campaign-line">LINEでお取り置き・オンライン決済・郵送も可能です</p>
     </div>
   </div>
 </section>
@@ -1100,6 +1133,15 @@
         <div><span>ドライヤー Shine Rebirth Hair Dryer JEWEL</span><span><s>55,000円</s> → <strong>44,000円</strong>（税込）</span></div>
       </div>
       <p class="campaign-reminder">12月30日まで／台数限定のため、期間内でも終了する場合があります</p>
+      <div class="line-services">
+        <p class="line-services-title">ご来店が難しい方もLINEで承ります</p>
+        <ul>
+          <li>お取り置き<span>キャンペーン価格で確保</span></li>
+          <li>オンライン決済<span>LINEからお支払い</span></li>
+          <li>郵送<span>ご自宅へお届け</span></li>
+        </ul>
+        <p class="line-services-note">LINEでお取り置き・オンライン決済・郵送も可能です。<br>お気軽にメッセージください。</p>
+      </div>
       <div class="cta-buttons">
         <a href="https://lin.ee/6WoCtZC" class="btn line" target="_blank" rel="noopener">LINEで問い合わせる</a>
       </div>
