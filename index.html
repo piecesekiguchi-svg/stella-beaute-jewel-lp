@@ -466,12 +466,12 @@
   .dryer { background: var(--navy-2); }
 
   /* 比較表 */
-  .compare { background: var(--navy); }
-  .compare-block + .compare-block { margin-top: 72px; }
+  .compare-block { margin-top: 72px; }
   .compare-block h3 {
     font-family: var(--serif);
     font-weight: 500;
-    font-size: 18px;
+    font-size: 20px;
+    line-height: 1.7;
     color: var(--cream);
     text-align: center;
     margin-bottom: 8px;
@@ -893,6 +893,54 @@
         </ul>
       </div>
 
+      <div class="compare-block fade">
+        <span class="section-label">COMPARISON</span>
+        <h3>他社と何が違うの？<br>ストレートアイロン比較</h3>
+        <p class="scroll-hint">← 横にスクロールできます →</p>
+        <div class="table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th scope="col"></th>
+                <th scope="col" class="hl">ステラボーテ</th>
+                <th scope="col">リファ</th>
+                <th scope="col">KINUJO</th>
+                <th scope="col">パナソニック</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">価格（税込）</th>
+                <td class="hl"><s>38,000円</s><br>30,400円<small>12/30まで 20%OFF</small></td>
+                <td>—</td><td>—</td><td>—</td>
+              </tr>
+              <tr>
+                <th scope="row">スチーム</th>
+                <td class="hl">◎ 約140℃の<br>給水式スチーム</td>
+                <td>× なし</td><td>× なし</td><td>△ ナノイー<br>（スチームではない）</td>
+              </tr>
+              <tr>
+                <th scope="row">最低温度</th>
+                <td class="hl">40℃</td>
+                <td>140℃</td><td>130℃</td><td>130℃</td>
+              </tr>
+              <tr>
+                <th scope="row">プレート</th>
+                <td class="hl">ジュエリー×<br>ボタニカルオイル配合</td>
+                <td>カーボンレイヤー</td><td>シルクプレート</td><td>スムースグロス<br>コーティング</td>
+              </tr>
+              <tr>
+                <th scope="row">重さ</th>
+                <td class="hl">275g</td>
+                <td>約295〜325g</td><td>約370g前後</td><td>約380g</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-comment">水分を足しながら伸ばせること、低温から使えること。この2つが、ダメージを気にする方への大きな違いです。</p>
+        <p class="compare-footnote">※比較内容は各社公表情報をもとにした目安です。モデルにより異なる場合があります。</p>
+      </div>
+
       <div class="product-cta fade">
         <div class="price-card">
           <span class="price-regular">通常 38,000円（税込）</span>
@@ -961,73 +1009,9 @@
         </ul>
       </div>
 
-      <div class="product-cta fade">
-        <div class="price-card">
-          <span class="price-regular">通常 55,000円（税込）</span>
-          <span class="price-sale">44,000<small>円（税込）</small></span>
-          <span class="price-badge">20%OFF ／ 11,000円引き</span>
-        </div>
-        <a href="#contact" class="btn">サロンで体験・相談する</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- 5. 比較表 -->
-  <section class="compare">
-    <div class="container">
-      <div class="fade">
+      <div class="compare-block fade">
         <span class="section-label">COMPARISON</span>
-        <h2 class="section-title">他社と何が違うの？</h2>
-      </div>
-
-      <div class="compare-block fade">
-        <h3>ストレートアイロン比較</h3>
-        <p class="scroll-hint">← 横にスクロールできます →</p>
-        <div class="table-wrap">
-          <table class="compare-table">
-            <thead>
-              <tr>
-                <th scope="col"></th>
-                <th scope="col" class="hl">ステラボーテ</th>
-                <th scope="col">リファ</th>
-                <th scope="col">KINUJO</th>
-                <th scope="col">パナソニック</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th scope="row">価格（税込）</th>
-                <td class="hl"><s>38,000円</s><br>30,400円<small>12/30まで 20%OFF</small></td>
-                <td>—</td><td>—</td><td>—</td>
-              </tr>
-              <tr>
-                <th scope="row">スチーム</th>
-                <td class="hl">◎ 約140℃の<br>給水式スチーム</td>
-                <td>× なし</td><td>× なし</td><td>△ ナノイー<br>（スチームではない）</td>
-              </tr>
-              <tr>
-                <th scope="row">最低温度</th>
-                <td class="hl">40℃</td>
-                <td>140℃</td><td>130℃</td><td>130℃</td>
-              </tr>
-              <tr>
-                <th scope="row">プレート</th>
-                <td class="hl">ジュエリー×<br>ボタニカルオイル配合</td>
-                <td>カーボンレイヤー</td><td>シルクプレート</td><td>スムースグロス<br>コーティング</td>
-              </tr>
-              <tr>
-                <th scope="row">重さ</th>
-                <td class="hl">275g</td>
-                <td>約295〜325g</td><td>約370g前後</td><td>約380g</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="compare-comment">水分を足しながら伸ばせること、低温から使えること。この2つが、ダメージを気にする方への大きな違いです。</p>
-      </div>
-
-      <div class="compare-block fade">
-        <h3>ドライヤー比較</h3>
+        <h3>他社と何が違うの？<br>ドライヤー比較</h3>
         <p class="scroll-hint">← 横にスクロールできます →</p>
         <div class="table-wrap">
           <table class="compare-table">
@@ -1077,10 +1061,19 @@
         <p class="compare-comment">速さだけなら他社にも良い製品があります。ステラボーテの強みは、乾かしながら頭皮と髪を同時にケアできることです。</p>
         <p class="compare-footnote">※比較内容は各社公表情報をもとにした目安です。モデルにより異なる場合があります。</p>
       </div>
+
+      <div class="product-cta fade">
+        <div class="price-card">
+          <span class="price-regular">通常 55,000円（税込）</span>
+          <span class="price-sale">44,000<small>円（税込）</small></span>
+          <span class="price-badge">20%OFF ／ 11,000円引き</span>
+        </div>
+        <a href="#contact" class="btn">サロンで体験・相談する</a>
+      </div>
     </div>
   </section>
 
-  <!-- 6. おすすめ -->
+  <!-- 5. おすすめ -->
   <section class="recommend">
     <div class="container narrow fade">
       <span class="section-label">RECOMMEND</span>
@@ -1094,7 +1087,7 @@
     </div>
   </section>
 
-  <!-- 7. FAQ -->
+  <!-- 6. FAQ -->
   <section class="faq">
     <div class="container narrow fade">
       <span class="section-label">FAQ</span>
@@ -1120,7 +1113,7 @@
     </div>
   </section>
 
-  <!-- 8. フッターCTA -->
+  <!-- 7. フッターCTA -->
   <section class="footer-cta" id="contact">
     <i class="sparkle" style="top:14%; left:9%;"></i>
     <i class="sparkle" style="bottom:18%; right:8%; animation-delay:2s;"></i>
